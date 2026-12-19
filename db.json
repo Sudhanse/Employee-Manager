@@ -1,0 +1,37 @@
+{
+  "employees": [
+    {
+      "name": "Sudhan",
+      "email": "sudhan@gmail.com",
+      "phone": "9791986730",
+      "department": "IT",
+      "salary": 25000,
+      "id": "1"
+    },
+    {
+      "name": "Arun",
+      "email": "arun@gmail.com",
+      "phone": "9791986730",
+      "department": "HR",
+      "salary": 30000,
+      "id": "2"
+    },
+    {
+      "name": "Sundhar",
+      "email": "sundhar@gmail.com",
+      "phone": "9791986730",
+      "department": "Finance",
+      "salary": 28000,
+      "id": "3"
+    },
+    {
+      "name": "Ranjini",
+      "email": "mranjini@gmail.com",
+      "phone": "9791986730",
+      "department": "IT",
+      "salary": 30000,
+      "id": "FEr8eSk6xxE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

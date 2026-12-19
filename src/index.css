@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+button:hover,
+a:hover {
+  opacity: 0.85;
+}
